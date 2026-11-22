@@ -1,0 +1,37 @@
+{
+  "includeCoAuthoredBy": false,
+  "extraKnownMarketplaces": {
+    "hidicamar": {
+      "source": {
+        "source": "github",
+        "repo": "hidicamar/ai-skills"
+      }
+    }
+  },
+  "enabledPlugins": {
+    "flow@hidicamar": true
+  },
+  "permissions": {
+    "allow": [
+      "Bash(git status*)",
+      "Bash(git diff*)",
+      "Bash(git log*)",
+      "Bash(git show*)",
+      "Bash(git rev-parse*)",
+      "Bash(git branch --show-current)",
+      "Bash(curl -sS -o /dev/null -w '%{http_code}' http://numibo-landing.test)",
+      "Bash(composer test)",
+      "Bash(php artisan config:clear)",
+      "Bash(php artisan test --compact*)",
+      "Bash(vendor/bin/pint --dirty --format agent)",
+      "Bash(vendor/bin/pint --test)",
+      "Bash(npm run build)"
+    ],
+    "deny": [
+      "Bash(git push --force*)",
+      "Bash(git push -f *)",
+      "Bash(git push --no-verify*)",
+      "Bash(git commit --no-verify*)"
+    ]
+  }
+}

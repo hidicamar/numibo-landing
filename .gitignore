@@ -26,3 +26,4 @@ Homestead.json
 Homestead.yaml
 Thumbs.db
 /public/sitemap.xml
+.claude/settings.local.json
