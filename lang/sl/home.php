@@ -10,9 +10,10 @@ return [
         'subtitle' => 'Ustvari zabavne in učinkovite delovne liste le z nekaj kliki. Natisni jih ali reši na spletu – kot nalašč za učence od 1. do 5. razreda.',
         'screenshots_label' => 'Posnetki aplikacije',
         'screenshots' => [
-            'worksheet_filled' => 'Reševanje na spletu',
-            'worksheet_feedback' => 'Takojšnja povratna informacija',
-            'celebration_perfect' => 'Vse pravilno',
+            'child_home' => 'Današnja vadba',
+            'practice_keypad' => 'En račun naenkrat',
+            'times_table_map' => 'Zemljevid poštevanke',
+            'mascot_shop' => 'Oblaček, ki ga otrok obleče',
         ],
     ],
 
@@ -45,25 +46,6 @@ return [
         'cta' => 'Poglej celoten cenik',
     ],
 
-    'features' => [
-        'eyebrow' => 'Zakaj deluje',
-        'title' => 'Zasnovano za vajo, ki res prinese rezultate',
-        'items' => [
-            'feedback' => [
-                'title' => 'Povratna informacija, ki motivira',
-                'description' => 'Vsak odgovor se preveri takoj po vnosu, ob napaki se pokaže pravilni rezultat, za vse pravilne pa sledi praznovanje.',
-            ],
-            'answer_key' => [
-                'title' => 'Rešitve, kadar jih želiš',
-                'description' => 'Vklopi rešitve in PDF dobi še list z odgovori: pregledovanje je opravljeno v nekaj sekundah, otroci pa se lahko preverijo sami.',
-            ],
-            'any_device' => [
-                'title' => 'Deluje na vsaki napravi',
-                'description' => 'Telefon, tablica ali računalnik: delovni list ustvari na eni napravi in ga reši na drugi – brez nameščanja.',
-            ],
-        ],
-    ],
-
     'premium_features' => [
         'title' => 'Dodatki v paketu Premium',
         'items' => [
@@ -81,6 +63,33 @@ return [
                 'title' => 'Zvezdice, tedenski niz in značke',
                 'description' => 'Vsaka oddana vaja prinese do 3 zvezdice, šteje najboljši poskus. Če otrok vadi 3 dni na teden, se niz nadaljuje, zbira pa lahko še 12 značk.',
                 'image_alt' => 'Stran z nagradami otroka: zvezdice, tedenski niz in značke',
+            ],
+        ],
+    ],
+
+    'child_features' => [
+        'title' => 'Kaj vidi tvoj otrok',
+        'subtitle' => 'Otrok izbere svoj profil in vadi, nastavitve pa ostanejo zaklenjene. Del paketa Premium.',
+        'items' => [
+            'daily_practice' => [
+                'title' => 'Današnja vadba',
+                'description' => 'En račun naenkrat, z veliko številsko tipkovnico in takojšnjim preverjanjem.',
+                'image_alt' => 'Otrokova začetna stran z gumbom »Današnja vadba« in vajami staršev',
+            ],
+            'times_table_map' => [
+                'title' => 'Zemljevid poštevanke',
+                'description' => 'Na prvi pogled vidiš, kateri računi so osvojeni in katere je treba še vaditi.',
+                'image_alt' => 'Zemljevid poštevanke s poljem za vsak račun: osvojeni so modri, tisti v učenju rumeni',
+            ],
+            'games' => [
+                'title' => 'Tri igre z računi',
+                'description' => 'Sprint, Drži ali ne drži in Pari, vsakič proti lastnemu rekordu.',
+                'image_alt' => 'Stran z igrami Sprint, Drži ali ne drži in Pari',
+            ],
+            'mascot' => [
+                'title' => 'Oblaček, ki ga otrok obleče',
+                'description' => 'Za zvezdice, zaslužene z vajo, otrok kupi nove barve, kape in očala.',
+                'image_alt' => 'Trgovina za oblaček z barvami in pokrivali, cene so v zvezdicah',
             ],
         ],
     ],

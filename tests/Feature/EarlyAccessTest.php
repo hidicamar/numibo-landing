@@ -105,7 +105,7 @@ it('seeds an FAQ that matches early access in every locale', function (string $r
     foreach (['en', 'sl', 'de', 'hr', 'bs'] as $locale) {
         $faqs = Faq::withoutGlobalScopes()->where('lang', $locale)->get();
 
-        expect($faqs->where('is_visible', true))->toHaveCount(8)
+        expect($faqs->where('is_visible', true))->toHaveCount(12)
             ->and($faqs->where('is_visible', false))->toHaveCount(2)
             ->and($faqs->where('is_visible', true)->pluck('answer')->implode(' '))
             ->not->toContain((string) config('plans.trial_days').'-');

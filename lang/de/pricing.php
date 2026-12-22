@@ -23,6 +23,10 @@ return [
             'timed_exercises' => 'Übungen mit Zeitlimit',
             'child_profiles' => 'Kinderprofile (bis zu 4)',
             'rewards' => 'Sterne, Wochenserie und Abzeichen',
+            'daily_practice' => 'Übung für heute zu Themen, die du auswählst',
+            'times_table_map' => 'Einmaleins-Karte',
+            'games' => 'Spiele: Sprint, Wahr oder falsch und Paare',
+            'mascot' => 'Farben und Zubehör für die Wolke, gekauft mit Sternen',
         ],
     ],
 

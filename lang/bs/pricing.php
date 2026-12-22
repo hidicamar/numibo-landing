@@ -23,6 +23,10 @@ return [
             'timed_exercises' => 'Vježbe s vremenskim ograničenjem',
             'child_profiles' => 'Dječiji profili (do 4)',
             'rewards' => 'Zvjezdice, sedmični niz i značke',
+            'daily_practice' => 'Današnja vježba s temama koje biraš ti',
+            'times_table_map' => 'Mapa tablice množenja',
+            'games' => 'Igre Sprint, Istina ili laž i Parovi',
+            'mascot' => 'Boje i dodaci za oblačić koje dijete kupuje zvjezdicama',
         ],
     ],
 

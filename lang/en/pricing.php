@@ -23,6 +23,10 @@ return [
             'timed_exercises' => 'Exercises with a time limit',
             'child_profiles' => 'Child profiles (up to 4)',
             'rewards' => 'Stars, a weekly streak and badges',
+            'daily_practice' => 'Today\'s practice on topics you choose',
+            'times_table_map' => 'Times-table map',
+            'games' => 'Sprint, True or false and Pairs games',
+            'mascot' => 'Colours and accessories for the cloud, bought with stars',
         ],
     ],
 

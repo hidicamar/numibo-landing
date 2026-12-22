@@ -14,6 +14,10 @@
         ['label' => __('pricing.comparison.rows.timed_exercises'), 'starter' => false, 'premium' => true],
         ['label' => __('pricing.comparison.rows.child_profiles'), 'starter' => false, 'premium' => true],
         ['label' => __('pricing.comparison.rows.rewards'), 'starter' => false, 'premium' => true],
+        ['label' => __('pricing.comparison.rows.daily_practice'), 'starter' => false, 'premium' => true],
+        ['label' => __('pricing.comparison.rows.times_table_map'), 'starter' => false, 'premium' => true],
+        ['label' => __('pricing.comparison.rows.games'), 'starter' => false, 'premium' => true],
+        ['label' => __('pricing.comparison.rows.mascot'), 'starter' => false, 'premium' => true],
     ];
 @endphp
 

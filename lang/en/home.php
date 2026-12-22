@@ -10,9 +10,10 @@ return [
         'subtitle' => 'Create fun, effective math worksheets in just a few clicks. Print them or solve them online — perfect for grades 1 to 5.',
         'screenshots_label' => 'App screenshots',
         'screenshots' => [
-            'worksheet_filled' => 'Solving online',
-            'worksheet_feedback' => 'Instant feedback',
-            'celebration_perfect' => 'All correct',
+            'child_home' => 'Today\'s practice',
+            'practice_keypad' => 'One equation at a time',
+            'times_table_map' => 'Times-table map',
+            'mascot_shop' => 'A cloud to dress up',
         ],
     ],
 
@@ -45,25 +46,6 @@ return [
         'cta' => 'See full pricing',
     ],
 
-    'features' => [
-        'eyebrow' => 'Why it works',
-        'title' => 'Built for practice that actually sticks',
-        'items' => [
-            'feedback' => [
-                'title' => 'Feedback that motivates',
-                'description' => 'Every answer is checked the moment it is submitted, the correct one is shown, and a perfect score earns a celebration.',
-            ],
-            'answer_key' => [
-                'title' => 'An answer key when you want one',
-                'description' => 'Switch on solutions and the PDF gains a matching answer sheet, so marking takes seconds and kids can check their own work.',
-            ],
-            'any_device' => [
-                'title' => 'Works on any device',
-                'description' => 'Phone, tablet, or computer: build a worksheet on one and solve it on another, with nothing to install.',
-            ],
-        ],
-    ],
-
     'premium_features' => [
         'title' => 'Extras in the Premium plan',
         'items' => [
@@ -81,6 +63,33 @@ return [
                 'title' => 'Stars, a weekly streak and badges',
                 'description' => 'Every exercise handed in earns up to 3 stars, and the best try counts. Practising on 3 days a week keeps the streak going, and there are 12 badges to collect.',
                 'image_alt' => 'A child\'s rewards page with stars, the weekly streak and badges',
+            ],
+        ],
+    ],
+
+    'child_features' => [
+        'title' => 'What your child sees',
+        'subtitle' => 'Your child picks their profile and practises; settings stay locked. Part of the Premium plan.',
+        'items' => [
+            'daily_practice' => [
+                'title' => 'Today\'s practice',
+                'description' => 'One equation at a time on a big number pad, checked straight away.',
+                'image_alt' => 'A child\'s home page with the "Today\'s practice" button and the exercises from their parent',
+            ],
+            'times_table_map' => [
+                'title' => 'Times-table map',
+                'description' => 'See at a glance which facts are mastered and which need work.',
+                'image_alt' => 'Times-table map with a square for each fact: mastered ones are blue, the ones being learned are yellow',
+            ],
+            'games' => [
+                'title' => 'Three games with equations',
+                'description' => 'Sprint, True or false and Pairs, each against your child\'s own best.',
+                'image_alt' => 'Games page with Sprint, True or false and Pairs',
+            ],
+            'mascot' => [
+                'title' => 'A cloud to dress up',
+                'description' => 'Stars earned by practising buy new colours, hats and glasses.',
+                'image_alt' => 'The cloud\'s shop with colours and hats, priced in stars',
             ],
         ],
     ],

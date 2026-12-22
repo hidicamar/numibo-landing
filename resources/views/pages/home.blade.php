@@ -66,6 +66,29 @@
         </div>
     </section>
 
+    {{-- What the child sees --}}
+    <section class="bg-radial-picton-2 px-5 py-20 lg:px-8 lg:py-28">
+        <div class="mx-auto max-w-5xl">
+            <x-reveal class="mx-auto flex max-w-2xl flex-col gap-4 text-center">
+                <h2 class="text-dark">{{ __('home.child_features.title') }}</h2>
+                <p class="text-lg text-dark/70">{{ __('home.child_features.subtitle') }}</p>
+            </x-reveal>
+
+            <div class="mx-auto mt-14 grid max-w-3xl gap-6 md:grid-cols-2">
+                @foreach (config('screenshots.child_features') as $visual)
+                    <x-reveal wire:key="child-feature-{{ $visual['key'] }}" :delay="$loop->index * 120" class="flex flex-col rounded-2xl bg-white p-2 shadow-custom inset-ring-4 inset-ring-blue-50">
+                        <x-screenshots.step :visual="$visual" :alt="__('home.child_features.items.'.$visual['key'].'.image_alt')" />
+
+                        <div class="flex flex-col gap-3 px-5 pt-6 pb-5">
+                            <h6 class="text-dark">{{ __('home.child_features.items.'.$visual['key'].'.title') }}</h6>
+                            <p class="text-sm text-dark/70">{{ __('home.child_features.items.'.$visual['key'].'.description') }}</p>
+                        </div>
+                    </x-reveal>
+                @endforeach
+            </div>
+        </div>
+    </section>
+
     {{-- How it works --}}
     <section class="px-5 py-20 lg:px-8 lg:py-28">
         <div class="mx-auto max-w-5xl">
@@ -92,26 +115,8 @@
         </div>
     </section>
 
-    {{-- Why it works --}}
-    <section class="bg-radial-picton-2 px-5 py-20 lg:px-8 lg:py-28">
-        <div class="mx-auto max-w-5xl">
-            <x-reveal class="mx-auto flex max-w-2xl flex-col gap-3 text-center">
-                <span class="text-sm font-semibold tracking-wide text-blue-500 uppercase">{{ __('home.features.eyebrow') }}</span>
-                <h2 class="text-dark">{{ __('home.features.title') }}</h2>
-            </x-reveal>
-
-            <div class="mt-14 grid gap-5 md:grid-cols-3">
-                @foreach (['feedback' => 'check-badge', 'answer_key' => 'document-check', 'any_device' => 'device-phone-mobile'] as $key => $icon)
-                    <x-reveal wire:key="feature-{{ $key }}" :delay="$loop->index * 120">
-                        <x-cards.feature :icon="$icon" :title="__('home.features.items.'.$key.'.title')" :description="__('home.features.items.'.$key.'.description')" />
-                    </x-reveal>
-                @endforeach
-            </div>
-        </div>
-    </section>
-
     {{-- Premium features --}}
-    <section class="px-5 py-20 lg:px-8 lg:py-28">
+    <section class="bg-radial-picton-2 px-5 py-20 lg:px-8 lg:py-28">
         <div class="mx-auto max-w-5xl">
             <x-reveal class="mx-auto max-w-2xl text-center">
                 <h2 class="text-dark">{{ __('home.premium_features.title') }}</h2>

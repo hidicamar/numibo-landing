@@ -28,9 +28,14 @@ Numibo generates maths worksheets in a few taps. The adult picks the operation a
 - Exercise history exists in the app ("My exercises").
 - Premium plan features (Starter has none of them):
   - Timed exercises: when creating an exercise the parent can switch on a time limit (presets 3, 5, 10 or 15 minutes, or any whole number from 1 to 60). The clock starts on Start; when time runs out the exercise is handed in automatically and unanswered equations count as wrong. The PDF does not print the limit.
-  - Child profiles: up to 4, each with a nickname and one of 12 preset animal avatars; no child login, email, birth date or photo. The parent signs in and picks the child under "Who is practising?"; results are recorded per child. Exercises belong to the parent and any child can solve any of them. Deleting a child deletes that child's results and badges.
+  - Child profiles: up to 4, each with a nickname and one of 12 preset animal avatars; no child login, email, birth date or photo. The parent signs in and picks the child under "Who is practising?"; results are recorded per child. Exercises belong to the parent and any child can solve any of them. Deleting a child deletes all of that child's progress: results, stars, badges, the times-table map and mascot items.
   - Rewards, per child profile: stars per exercise (1 for handing in, 2 at 75%, 3 at 90%; the best try counts), a weekly streak (3 practice days in a week, Monday to Sunday) and 12 badges.
-  - Not in the product: child logins, a lock on the parent areas, a skill map, leaderboards, spending stars, a switch to turn rewards off. Do not imply any of them.
+  - Child home: a picked child sees "Today's practice" and the parent's newest exercises. Settings, the subscription, creating exercises and the exercise history are locked while a child is picked; a multiplication (such as 17 · 8) unlocks them. It is a hurdle, not a password: do not call it secure.
+  - Today's practice: rounds of 15 equations from the topics the parent chose for that child (addition and subtraction up to 10, 20 or 100; multiplying and dividing by 1 to 10), one at a time, checked at once. Equations last answered wrong or slowly take priority, and missed ones come back at the end of the round. The first round of the day earns up to 3 stars.
+  - Times-table map: every multiplication and division fact of tables 1 to 10 as not tried yet, learning or mastered, with a list of facts last answered wrong. The parent can open it for each child.
+  - Games: Sprint (60 seconds), True or false (20 equations) and Pairs. One star per game per day; a child plays only against their own best.
+  - Mascot shop: stars buy colours and accessories for the cloud. Stars cannot be bought with money.
+  - Not in the product: child logins, a password or PIN on the parent areas, leaderboards, a switch to turn rewards off. Do not imply any of them.
 - Five locales: Slovene (main), English, German, Croatian, Bosnian. Any app screenshot has to exist per locale.
 - Early access: while `plans.early_access` is on, the site presents Numibo as free with everything included, the Premium features too, and hides plans and prices. Paid plans are planned for later.
 

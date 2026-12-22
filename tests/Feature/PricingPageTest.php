@@ -44,6 +44,18 @@ it('lists the Premium-only features on the Premium card and in the comparison', 
     }
 });
 
+it('lists the child-side features as Premium-only in the comparison', function () {
+    $html = $this->get(route('pricing'))->assertOk()->getContent();
+    $comparison = Str::betweenFirst($html, '<table', '</table>');
+
+    foreach (['daily_practice', 'times_table_map', 'games', 'mascot'] as $feature) {
+        $label = e(__("pricing.comparison.rows.{$feature}"));
+
+        expect($comparison)->toContain($label)
+            ->and(Str::betweenFirst($comparison, $label, '</tr>'))->toMatch('/text-dark\/25.*text-green-500/s');
+    }
+});
+
 it('offers a free-trial CTA with the trial notice', function () {
     $this->get(route('pricing'))
         ->assertOk()

@@ -23,6 +23,10 @@ return [
             'timed_exercises' => 'Vaje s časovno omejitvijo',
             'child_profiles' => 'Profili otrok (največ 4)',
             'rewards' => 'Zvezdice, tedenski niz in značke',
+            'daily_practice' => 'Današnja vadba po temah, ki jih izbereš ti',
+            'times_table_map' => 'Zemljevid poštevanke',
+            'games' => 'Igre Sprint, Drži ali ne drži in Pari',
+            'mascot' => 'Barve in dodatki za oblaček, ki jih otrok kupi z zvezdicami',
         ],
     ],
 

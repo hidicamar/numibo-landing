@@ -10,9 +10,10 @@ return [
         'subtitle' => 'Erstelle mit wenigen Klicks abwechslungsreiche und wirkungsvolle Mathe-Arbeitsblätter. Drucke sie aus oder löse sie online – perfekt für Klasse 1 bis 5.',
         'screenshots_label' => 'Screenshots der App',
         'screenshots' => [
-            'worksheet_filled' => 'Online lösen',
-            'worksheet_feedback' => 'Sofortige Rückmeldung',
-            'celebration_perfect' => 'Alles richtig',
+            'child_home' => 'Übung für heute',
+            'practice_keypad' => 'Eine Aufgabe nach der anderen',
+            'times_table_map' => 'Einmaleins-Karte',
+            'mascot_shop' => 'Eine Wolke zum Anziehen',
         ],
     ],
 
@@ -45,25 +46,6 @@ return [
         'cta' => 'Alle Preise ansehen',
     ],
 
-    'features' => [
-        'eyebrow' => 'Warum es funktioniert',
-        'title' => 'Gemacht für Üben, das wirklich sitzt',
-        'items' => [
-            'feedback' => [
-                'title' => 'Rückmeldung, die motiviert',
-                'description' => 'Jede Antwort wird direkt nach der Eingabe geprüft, die richtige Lösung angezeigt – und bei voller Punktzahl gibt es eine Feier.',
-            ],
-            'answer_key' => [
-                'title' => 'Lösungsblatt auf Wunsch',
-                'description' => 'Schalte die Lösungen ein und das PDF bekommt ein passendes Lösungsblatt: Korrigieren dauert Sekunden, und Kinder können sich selbst kontrollieren.',
-            ],
-            'any_device' => [
-                'title' => 'Funktioniert auf jedem Gerät',
-                'description' => 'Handy, Tablet oder Computer: Erstelle das Arbeitsblatt auf dem einen und löse es auf dem anderen – ganz ohne Installation.',
-            ],
-        ],
-    ],
-
     'premium_features' => [
         'title' => 'Extras im Premium-Tarif',
         'items' => [
@@ -81,6 +63,33 @@ return [
                 'title' => 'Sterne, Wochenserie und Abzeichen',
                 'description' => 'Jede abgegebene Übung bringt bis zu 3 Sterne, der beste Versuch zählt. Wer an 3 Tagen pro Woche übt, hält die Serie, und es gibt 12 Abzeichen zu sammeln.',
                 'image_alt' => 'Belohnungsseite eines Kindes mit Sternen, Wochenserie und Abzeichen',
+            ],
+        ],
+    ],
+
+    'child_features' => [
+        'title' => 'Was dein Kind sieht',
+        'subtitle' => 'Dein Kind wählt sein Profil und übt, die Einstellungen bleiben gesperrt. Teil des Premium-Pakets.',
+        'items' => [
+            'daily_practice' => [
+                'title' => 'Übung für heute',
+                'description' => 'Eine Aufgabe nach der anderen, mit großer Zahlentastatur und sofortiger Prüfung.',
+                'image_alt' => 'Startseite eines Kindes mit dem Knopf „Übung für heute“ und den Übungen der Eltern',
+            ],
+            'times_table_map' => [
+                'title' => 'Einmaleins-Karte',
+                'description' => 'Du siehst auf einen Blick, was sitzt und was noch Übung braucht.',
+                'image_alt' => 'Einmaleins-Karte mit einem Feld pro Aufgabe: gemeisterte sind blau, noch nicht sichere gelb',
+            ],
+            'games' => [
+                'title' => 'Drei Spiele mit Aufgaben',
+                'description' => 'Sprint, Wahr oder falsch und Paare, immer gegen die eigene Bestleistung.',
+                'image_alt' => 'Seite mit den Spielen Sprint, Wahr oder falsch und Paare',
+            ],
+            'mascot' => [
+                'title' => 'Eine Wolke zum Anziehen',
+                'description' => 'Mit erübten Sternen gibt es neue Farben, Mützen und Brillen.',
+                'image_alt' => 'Laden für die Wolke mit Farben und Hüten, die Preise sind in Sternen',
             ],
         ],
     ],

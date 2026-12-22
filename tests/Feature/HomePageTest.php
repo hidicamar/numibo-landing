@@ -176,6 +176,34 @@ it('has a Premium feature screenshot file for every feature and locale', functio
     }
 });
 
+it('shows every child-side feature with its phone screenshot in every locale', function () {
+    foreach (['en', 'sl', 'de', 'hr', 'bs'] as $locale) {
+        app()->setLocale($locale);
+
+        $response = $this->get(route('home'))
+            ->assertOk()
+            ->assertSee('lang="'.$locale.'"', false)
+            ->assertSee(__('home.child_features.title'))
+            ->assertSee(__('home.child_features.subtitle'));
+
+        foreach (config('screenshots.child_features') as $visual) {
+            $response
+                ->assertSee(__("home.child_features.items.{$visual['key']}.title"))
+                ->assertSee(__("home.child_features.items.{$visual['key']}.description"))
+                ->assertSee(__("home.child_features.items.{$visual['key']}.image_alt"))
+                ->assertSee("img/usage/{$locale}/img-{$visual['images'][0]}-mobile.png");
+        }
+    }
+});
+
+it('has a child-side screenshot file for every feature and locale', function () {
+    foreach (['en', 'sl', 'de', 'hr', 'bs'] as $locale) {
+        foreach (config('screenshots.child_features') as $visual) {
+            expect(public_path("img/usage/{$locale}/img-{$visual['images'][0]}-mobile.png"))->toBeFile();
+        }
+    }
+});
+
 it('answers the Premium feature questions in the seeded FAQ', function (string $locale, array $questions) {
     $this->seed(FaqSeeder::class);
     app()->setLocale($locale);
@@ -223,8 +251,8 @@ it('builds the case before pricing and keeps blog and newsletter below the final
     $this->get(route('home'))
         ->assertOk()
         ->assertSeeInOrder([
+            __('home.child_features.title'),
             __('home.steps.title'),
-            __('home.features.title'),
             __('home.premium_features.title'),
             __('home.pricing.title'),
             __('home.faq.title'),

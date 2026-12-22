@@ -46,6 +46,22 @@ class FaqSeeder extends Seeder
             'answer' => 'To so nagrade v paketu Premium in pripadajo profilu otroka. Vsaka oddana vaja prinese do 3 zvezdice: pri 75 % pravilnih 2 in pri 90 % 3; šteje najboljši poskus. Če otrok vadi 3 dni v tednu (od ponedeljka do nedelje), se tedenski niz nadaljuje, osvojiti pa je mogoče 12 značk.',
         ],
         [
+            'question' => 'Kaj je današnja vadba?',
+            'answer' => 'Krog 15 računov za otroka s profilom, del paketa Premium. Teme izbereš ti, za vsakega otroka posebej: seštevanje in odštevanje do 10, 20 ali 100 ter množenje in deljenje s števili od 1 do 10. Po napaki otrok vidi pravilen odgovor, račun pa se na koncu kroga ponovi. Prvi krog v dnevu prinese do 3 zvezdice, naslednji so dodatna vadba.',
+        ],
+        [
+            'question' => 'Ali lahko otrok odpre nastavitve ali naročnino?',
+            'answer' => 'Ko je pri »Kdo vadi?« izbran otrok, so nastavitve, naročnina, ustvarjanje vaj in zgodovina vaj zaklenjeni. Odklene jih račun množenja, na primer 17 · 8. To je ovira za mlajše otroke, ne geslo: starejši otrok ga lahko reši sam.',
+        ],
+        [
+            'question' => 'Ali zvezdice ali dodatki za oblaček stanejo denar?',
+            'answer' => 'Ne. Otrok zvezdice zasluži z oddanimi vajami, današnjo vadbo in igrami, z njimi pa kupi barve in dodatke za oblaček. Z denarjem zvezdic ni mogoče kupiti. Tudi ko jih porabi, mu značke ostanejo.',
+        ],
+        [
+            'question' => 'Ali otroci tekmujejo med seboj?',
+            'answer' => 'Ne, lestvice ni. V igrah Sprint, Drži ali ne drži in Pari otrok izboljšuje samo svoj rekord. Vsak otrok ima svoje zvezdice, značke in zemljevid poštevanke.',
+        ],
+        [
             'question' => 'Ali lahko zamenjam jezik?',
             'answer' => 'Da, aplikacija je na voljo v slovenščini, angleščini, nemščini, hrvaščini in bosanščini.',
         ],
@@ -92,6 +108,22 @@ class FaqSeeder extends Seeder
         [
             'question' => 'What are stars, the weekly streak and badges?',
             'answer' => 'They are the Premium rewards, and they belong to a child profile. Every exercise handed in earns up to 3 stars: 2 stars at 75% correct and 3 stars at 90%; the best try counts. Practising on 3 days in a week, Monday to Sunday, keeps the weekly streak going, and there are 12 badges to earn.',
+        ],
+        [
+            'question' => 'What is today\'s practice?',
+            'answer' => 'A round of 15 equations for a child with a profile, part of Premium. You choose the topics for each child: addition and subtraction up to 10, 20 or 100, and multiplying and dividing by the numbers 1 to 10. After a mistake your child sees the correct answer, and the equation comes back at the end of the round. The first round of the day earns up to 3 stars; any others are extra practice.',
+        ],
+        [
+            'question' => 'Can my child open the settings or the subscription?',
+            'answer' => 'While a child is picked under "Who is practising?", the settings, the subscription, creating exercises and the exercise history are locked. A multiplication such as 17 · 8 unlocks them. It is a hurdle for younger children, not a password: an older child can solve it.',
+        ],
+        [
+            'question' => 'Do stars or items for the cloud cost money?',
+            'answer' => 'No. Your child earns stars with exercises they hand in, today\'s practice and games, and uses them to buy colours and accessories for the cloud. Stars cannot be bought with money. Spending them does not take away any badges.',
+        ],
+        [
+            'question' => 'Do children compete with each other?',
+            'answer' => 'No, there is no leaderboard. In Sprint, True or false and Pairs, a child only improves their own best. Each child has their own stars, badges and times-table map.',
         ],
         [
             'question' => 'Can I change the language?',
@@ -142,6 +174,22 @@ class FaqSeeder extends Seeder
             'answer' => 'Das sind die Belohnungen in Premium, und sie gehören zu einem Kinderprofil. Jede abgegebene Übung bringt bis zu 3 Sterne: ab 75 % richtig 2 und ab 90 % 3; der beste Versuch zählt. Wer an 3 Tagen in einer Woche (Montag bis Sonntag) übt, hält die Wochenserie, und es gibt 12 Abzeichen zu verdienen.',
         ],
         [
+            'question' => 'Was ist die Übung für heute?',
+            'answer' => 'Eine Runde mit 15 Aufgaben für ein Kind mit Profil, enthalten in Premium. Die Themen wählst du für jedes Kind selbst aus: Addition und Subtraktion bis 10, 20 oder 100 sowie Multiplizieren und Dividieren mit den Zahlen von 1 bis 10. Nach einem Fehler sieht dein Kind die richtige Antwort, und die Aufgabe kommt am Ende der Runde noch einmal. Die erste Runde am Tag bringt bis zu 3 Sterne, weitere sind zusätzliche Übung.',
+        ],
+        [
+            'question' => 'Kann mein Kind die Einstellungen oder das Abo öffnen?',
+            'answer' => 'Solange unter „Wer übt?“ ein Kind ausgewählt ist, sind die Einstellungen, das Abo, das Erstellen von Übungen und der Übungsverlauf gesperrt. Eine Multiplikationsaufgabe wie 17 · 8 öffnet sie. Das ist eine Hürde für jüngere Kinder, kein Passwort: Ein älteres Kind kann sie selbst lösen.',
+        ],
+        [
+            'question' => 'Kosten Sterne oder Zubehör für die Wolke Geld?',
+            'answer' => 'Nein. Sterne verdient sich dein Kind mit abgegebenen Übungen, der Übung für heute und Spielen und kauft damit Farben und Zubehör für die Wolke. Mit Geld kann man keine Sterne kaufen. Auch wenn die Sterne ausgegeben sind, bleiben die Abzeichen erhalten.',
+        ],
+        [
+            'question' => 'Treten Kinder gegeneinander an?',
+            'answer' => 'Nein, es gibt keine Rangliste. In den Spielen Sprint, Wahr oder falsch und Paare verbessert ein Kind nur den eigenen Rekord. Jedes Kind hat eigene Sterne, Abzeichen und eine eigene Einmaleins-Karte.',
+        ],
+        [
             'question' => 'Kann ich die Sprache ändern?',
             'answer' => 'Ja, die App ist auf Slowenisch, Englisch, Deutsch, Kroatisch und Bosnisch verfügbar.',
         ],
@@ -190,6 +238,22 @@ class FaqSeeder extends Seeder
             'answer' => 'To su nagrade u paketu Premium i pripadaju profilu djeteta. Svaka predana vježba donosi do 3 zvjezdice: uz 75 % točnih 2, a uz 90 % 3; računa se najbolji pokušaj. Vježbanje 3 dana u tjednu (od ponedjeljka do nedjelje) održava tjedni niz, a može se osvojiti 12 znački.',
         ],
         [
+            'question' => 'Što je današnja vježba?',
+            'answer' => 'Krug od 15 zadataka za dijete s profilom, dio paketa Premium. Teme biraš ti, za svako dijete posebno: zbrajanje i oduzimanje do 10, 20 ili 100 te množenje i dijeljenje s brojevima od 1 do 10. Nakon pogreške dijete vidi točan odgovor, a zadatak se ponovi na kraju kruga. Prvi krug u danu donosi do 3 zvjezdice, a sljedeći su dodatna vježba.',
+        ],
+        [
+            'question' => 'Može li dijete otvoriti postavke ili pretplatu?',
+            'answer' => 'Dok je pod „Tko vježba?” odabrano dijete, postavke, pretplata, izrada vježbi i povijest vježbi su zaključane. Otključava ih zadatak množenja, na primjer 17 · 8. To je prepreka za mlađu djecu, a ne lozinka: starije dijete može ga riješiti samo.',
+        ],
+        [
+            'question' => 'Plaćaju li se zvjezdice ili dodaci za oblačić novcem?',
+            'answer' => 'Ne. Dijete zvjezdice zarađuje predanim vježbama, današnjom vježbom i igrama, a njima kupuje boje i dodatke za oblačić. Zvjezdice se ne mogu kupiti novcem. I kad ih potroši, značke mu ostaju.',
+        ],
+        [
+            'question' => 'Natječu li se djeca međusobno?',
+            'answer' => 'Ne, ljestvice nema. U igrama Sprint, Istina ili laž i Parovi dijete popravlja samo vlastiti rekord. Svako dijete ima svoje zvjezdice, značke i kartu tablice množenja.',
+        ],
+        [
             'question' => 'Mogu li promijeniti jezik?',
             'answer' => 'Da, aplikacija je dostupna na slovenskom, engleskom, njemačkom, hrvatskom i bosanskom jeziku.',
         ],
@@ -236,6 +300,22 @@ class FaqSeeder extends Seeder
         [
             'question' => 'Šta su zvjezdice, sedmični niz i značke?',
             'answer' => 'To su nagrade u paketu Premium i pripadaju profilu djeteta. Svaka predana vježba donosi do 3 zvjezdice: uz 75 % tačnih 2, a uz 90 % 3; računa se najbolji pokušaj. Vježbanje 3 dana u sedmici (od ponedjeljka do nedjelje) održava sedmični niz, a može se osvojiti 12 znački.',
+        ],
+        [
+            'question' => 'Šta je današnja vježba?',
+            'answer' => 'Krug od 15 zadataka za dijete s profilom, dio paketa Premium. Teme biraš ti, za svako dijete posebno: sabiranje i oduzimanje do 10, 20 ili 100 te množenje i dijeljenje s brojevima od 1 do 10. Nakon greške dijete vidi tačan odgovor, a zadatak se ponovi na kraju kruga. Prvi krug u danu donosi do 3 zvjezdice, a sljedeći su dodatna vježba.',
+        ],
+        [
+            'question' => 'Može li dijete otvoriti postavke ili pretplatu?',
+            'answer' => 'Dok je pod „Ko vježba?” odabrano dijete, postavke, pretplata, pravljenje vježbi i historija vježbi su zaključani. Otključava ih zadatak množenja, na primjer 17 · 8. To je prepreka za mlađu djecu, a ne lozinka: starije dijete može ga riješiti samo.',
+        ],
+        [
+            'question' => 'Plaćaju li se zvjezdice ili dodaci za oblačić novcem?',
+            'answer' => 'Ne. Dijete zvjezdice zarađuje predanim vježbama, današnjom vježbom i igrama, a njima kupuje boje i dodatke za oblačić. Zvjezdice se ne mogu kupiti novcem. I kad ih potroši, značke mu ostaju.',
+        ],
+        [
+            'question' => 'Takmiče li se djeca međusobno?',
+            'answer' => 'Ne, rang-liste nema. U igrama Sprint, Istina ili laž i Parovi dijete popravlja samo vlastiti rekord. Svako dijete ima svoje zvjezdice, značke i mapu tablice množenja.',
         ],
         [
             'question' => 'Mogu li promijeniti jezik?',

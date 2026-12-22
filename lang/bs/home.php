@@ -10,9 +10,10 @@ return [
         'subtitle' => 'Napravi zabavne i efikasne radne listove iz matematike u samo nekoliko klikova. Odštampaj ih ili rješavaj online — savršeno za 1.–5. razred.',
         'screenshots_label' => 'Snimci ekrana aplikacije',
         'screenshots' => [
-            'worksheet_filled' => 'Rješavanje online',
-            'worksheet_feedback' => 'Trenutna povratna informacija',
-            'celebration_perfect' => 'Sve tačno',
+            'child_home' => 'Današnja vježba',
+            'practice_keypad' => 'Jedan po jedan zadatak',
+            'times_table_map' => 'Mapa tablice množenja',
+            'mascot_shop' => 'Oblačić koji dijete oblači',
         ],
     ],
 
@@ -45,25 +46,6 @@ return [
         'cta' => 'Pogledaj sve cijene',
     ],
 
-    'features' => [
-        'eyebrow' => 'Zašto funkcioniše',
-        'title' => 'Osmišljeno za vježbanje koje zaista ostaje',
-        'items' => [
-            'feedback' => [
-                'title' => 'Povratna informacija koja motivira',
-                'description' => 'Svaki se odgovor provjerava odmah nakon unosa, prikazuje se tačan rezultat, a za sve tačne slijedi proslava.',
-            ],
-            'answer_key' => [
-                'title' => 'Rješenja kad ih želiš',
-                'description' => 'Uključi rješenja i PDF dobija list s odgovorima: ispravljanje traje sekunde, a djeca se mogu provjeriti sama.',
-            ],
-            'any_device' => [
-                'title' => 'Radi na svakom uređaju',
-                'description' => 'Mobitel, tablet ili računar: napravi radni list na jednom, a rješavaj na drugom — bez instalacije.',
-            ],
-        ],
-    ],
-
     'premium_features' => [
         'title' => 'Dodaci u paketu Premium',
         'items' => [
@@ -81,6 +63,33 @@ return [
                 'title' => 'Zvjezdice, sedmični niz i značke',
                 'description' => 'Svaka predana vježba donosi do 3 zvjezdice, a računa se najbolji pokušaj. Vježbanje 3 dana sedmično održava niz, a čeka i 12 znački za skupljanje.',
                 'image_alt' => 'Stranica s nagradama djeteta: zvjezdice, sedmični niz i značke',
+            ],
+        ],
+    ],
+
+    'child_features' => [
+        'title' => 'Šta vidi tvoje dijete',
+        'subtitle' => 'Dijete odabere svoj profil i vježba, a postavke ostaju zaključane. Dio paketa Premium.',
+        'items' => [
+            'daily_practice' => [
+                'title' => 'Današnja vježba',
+                'description' => 'Jedan po jedan zadatak, s velikom numeričkom tastaturom i trenutnom provjerom.',
+                'image_alt' => 'Početna stranica djeteta s dugmetom „Današnja vježba” i vježbama od roditelja',
+            ],
+            'times_table_map' => [
+                'title' => 'Mapa tablice množenja',
+                'description' => 'Na prvi pogled vidiš šta je savladano, a šta treba još vježbati.',
+                'image_alt' => 'Mapa tablice množenja s poljem za svaki zadatak: savladani su plavi, a oni koji se uče žuti',
+            ],
+            'games' => [
+                'title' => 'Tri igre sa zadacima',
+                'description' => 'Sprint, Istina ili laž i Parovi, uvijek protiv vlastitog rekorda.',
+                'image_alt' => 'Stranica s igrama Sprint, Istina ili laž i Parovi',
+            ],
+            'mascot' => [
+                'title' => 'Oblačić koji dijete oblači',
+                'description' => 'Zvjezdicama zarađenim vježbom dijete kupuje nove boje, kape i naočale.',
+                'image_alt' => 'Prodavnica za oblačić s bojama i kapama, cijene su u zvjezdicama',
             ],
         ],
     ],
